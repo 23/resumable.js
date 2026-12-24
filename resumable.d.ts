@@ -142,6 +142,10 @@ declare namespace Resumable {
      **/
     chunkRetryInterval?: number;
     /**
+     * List of HTTP status codes that define if the chunk upload was a permanent error and should not retry the upload. (Default: [400, 401, 403, 404, 409, 415, 500, 501])
+     **/
+    permanentErrors?: number[];
+    /**
      * Standard CORS requests do not send or set any cookies by default. In order to include cookies as part of the request, you need to set the withCredentials property to true. (Default: false)
      **/
     withCredentials?: boolean;
